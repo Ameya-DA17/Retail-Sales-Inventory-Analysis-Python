@@ -1,0 +1,11 @@
+store_id,store_name,city,region,format,area_sqft,open_date
+S01,UrbanShelf Andheri,Mumbai,West,Hypermarket,42000,2019-03-15
+S02,UrbanShelf Thane,Mumbai,West,Supermarket,18000,2020-08-01
+S03,UrbanShelf Baner,Pune,West,Supermarket,16000,2021-01-10
+S04,UrbanShelf Kothrud,Pune,West,Express,6000,2022-02-20
+S05,UrbanShelf Whitefield,Bangalore,South,Hypermarket,40000,2019-11-05
+S06,UrbanShelf Indiranagar,Bengaluru,South,Express,5500,2021-07-18
+S07,UrbanShelf Gachibowli,Hyderabad,South,Supermarket,17500,2020-12-12
+S08,UrbanShelf Gurugram,Delhi NCR,North,Hypermarket,45000,2018-10-01
+S09,UrbanShelf Noida,Delhi NCR,North,Supermarket,15000,2021-04-04
+S10,UrbanShelf Satellite,Ahmedabad,West,Express,6500,2024-06-01

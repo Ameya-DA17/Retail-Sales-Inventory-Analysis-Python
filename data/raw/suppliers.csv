@@ -1,0 +1,9 @@
+supplier_id,supplier_name,base_city,lead_time_mean_days,lead_time_std_days,contract_fill_rate,payment_terms_days
+SUP01,Annapurna Agro Traders,Indore,4.0,1.2,0.97,30
+SUP02,Sahyadri Dairy Co-op,Pune,1.5,0.5,0.95,7
+SUP03,GreenLeaf Farm Fresh,Nashik,1.5,0.7,0.9,7
+SUP04,Coolwave Beverages Pvt Ltd,Vadodara,4.5,1.8,0.93,30
+SUP05,CrunchTime Foods,Ahmedabad,3.5,1.0,0.96,30
+SUP06,PolarBite Frozen Foods,Mumbai,3.0,1.5,0.91,15
+SUP07,Glow & Care Consumer Ltd,Baddi,6.0,2.2,0.94,45
+SUP08,SparkleHome Products,Daman,5.0,1.6,0.95,45
